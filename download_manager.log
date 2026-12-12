@@ -69077,3 +69077,212 @@
 2026-12-11 16:14:56,370 [INFO] Resultado: 12 sucessos, 16 falhas
 2026-12-11 16:14:56,370 [WARNING] Alguns downloads falharam. Verifique os logs.
 2026-12-11 16:14:56,370 [INFO] Script finalizado
+2026-12-12 11:22:35,315 [INFO] Iniciando processo de download
+2026-12-12 11:22:35,315 [INFO] Preparando estrutura de diretórios...
+2026-12-12 11:22:35,316 [INFO] Diretório limpo: /home/runner/work/iMPlayer/iMPlayer/playlists
+2026-12-12 11:22:35,316 [INFO] Diretório criado: /home/runner/work/iMPlayer/iMPlayer/playlists
+2026-12-12 11:22:35,317 [INFO] Diretório limpo: /home/runner/work/iMPlayer/iMPlayer/epg
+2026-12-12 11:22:35,317 [INFO] Diretório criado: /home/runner/work/iMPlayer/iMPlayer/epg
+2026-12-12 11:22:35,318 [INFO] Diretório limpo: /home/runner/work/iMPlayer/iMPlayer/iMPlayer
+2026-12-12 11:22:35,318 [INFO] Diretório criado: /home/runner/work/iMPlayer/iMPlayer/iMPlayer
+2026-12-12 11:22:35,318 [INFO] Iniciando 28 downloads com 5 threads...
+2026-12-12 11:22:35,318 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:35,319 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:35,319 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:35,319 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:35,320 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:35,483 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:35,488 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:35,488 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:35,591 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:35,642 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:37,485 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:37,491 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:37,491 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:37,592 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:37,614 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:37,644 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:37,706 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:37,734 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:37,811 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:37,854 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:41,618 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:41,709 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:41,739 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:41,747 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:41,747 [ERROR] Falha após 3 tentativas: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:41,748 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:41,814 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:41,858 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:41,864 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:41,864 [ERROR] Falha após 3 tentativas: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:41,864 [INFO] Tentativa 1/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/PiauiTV.m3u
+2026-12-12 11:22:41,866 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:41,942 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:41,942 [ERROR] Falha após 3 tentativas: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:41,942 [INFO] Tentativa 1/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/PiauiTV.m3u
+2026-12-12 11:22:41,993 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:41,993 [ERROR] Falha após 3 tentativas: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:41,993 [INFO] Tentativa 1/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/m3u4u_proton.me.m3u
+2026-12-12 11:22:42,019 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:42,037 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:42,037 [ERROR] Falha após 3 tentativas: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:42,037 [INFO] Tentativa 1/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/m3u4u_proton.me.m3u
+2026-12-12 11:22:42,094 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:42,136 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:42,215 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:43,868 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:44,000 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:44,019 [INFO] Tentativa 2/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/PiauiTV.m3u
+2026-12-12 11:22:44,096 [INFO] Tentativa 2/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/PiauiTV.m3u
+2026-12-12 11:22:44,138 [INFO] Tentativa 2/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/m3u4u_proton.me.m3u
+2026-12-12 11:22:44,184 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:44,202 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:44,217 [INFO] Tentativa 2/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/m3u4u_proton.me.m3u
+2026-12-12 11:22:44,280 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:44,334 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:48,004 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:48,154 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:48,154 [ERROR] Falha após 3 tentativas: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:48,154 [INFO] Tentativa 1/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/playlist.m3u
+2026-12-12 11:22:48,189 [INFO] Tentativa 3/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/PiauiTV.m3u
+2026-12-12 11:22:48,206 [INFO] Tentativa 3/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/PiauiTV.m3u
+2026-12-12 11:22:48,264 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:48,284 [INFO] Tentativa 3/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/m3u4u_proton.me.m3u
+2026-12-12 11:22:48,304 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:48,305 [ERROR] Falha após 3 tentativas: https://gitlab.com/josieljefferson12/playlists/-/raw/main/PiauiTV.m3u
+2026-12-12 11:22:48,305 [INFO] Tentativa 1/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/playlist.m3u
+2026-12-12 11:22:48,315 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:48,315 [ERROR] Falha após 3 tentativas: https://gitlab.com/josieljefferson12/playlists/-/raw/main/PiauiTV.m3u
+2026-12-12 11:22:48,316 [INFO] Tentativa 1/3 - URL: https://gitlab.com/josielluz/playlists/-/raw/main/playlists.m3u
+2026-12-12 11:22:48,338 [INFO] Tentativa 3/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/m3u4u_proton.me.m3u
+2026-12-12 11:22:48,405 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:48,405 [ERROR] Falha após 3 tentativas: https://gitlab.com/josieljefferson12/playlists/-/raw/main/m3u4u_proton.me.m3u
+2026-12-12 11:22:48,406 [INFO] Tentativa 1/3 - URL: https://gitlab.com/josielluz/playlists/-/raw/main/playlists.m3u
+2026-12-12 11:22:48,421 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:48,446 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:48,446 [ERROR] Falha após 3 tentativas: https://gitlab.com/josieljefferson12/playlists/-/raw/main/m3u4u_proton.me.m3u
+2026-12-12 11:22:48,447 [INFO] Tentativa 1/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/pornstars.m3u
+2026-12-12 11:22:48,485 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:48,565 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:48,570 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:50,267 [INFO] Tentativa 2/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/playlist.m3u
+2026-12-12 11:22:50,379 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:50,422 [INFO] Tentativa 2/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/playlist.m3u
+2026-12-12 11:22:50,487 [INFO] Tentativa 2/3 - URL: https://gitlab.com/josielluz/playlists/-/raw/main/playlists.m3u
+2026-12-12 11:22:50,536 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:50,567 [INFO] Tentativa 2/3 - URL: https://gitlab.com/josielluz/playlists/-/raw/main/playlists.m3u
+2026-12-12 11:22:50,572 [INFO] Tentativa 2/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/pornstars.m3u
+2026-12-12 11:22:50,601 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:50,683 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:50,692 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:54,384 [INFO] Tentativa 3/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/playlist.m3u
+2026-12-12 11:22:54,499 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:54,499 [ERROR] Falha após 3 tentativas: https://gitlab.com/josieljefferson12/playlists/-/raw/main/playlist.m3u
+2026-12-12 11:22:54,500 [INFO] Tentativa 1/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/pornstars.m3u
+2026-12-12 11:22:54,541 [INFO] Tentativa 3/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/playlist.m3u
+2026-12-12 11:22:54,605 [INFO] Tentativa 3/3 - URL: https://gitlab.com/josielluz/playlists/-/raw/main/playlists.m3u
+2026-12-12 11:22:54,624 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:54,671 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:54,671 [ERROR] Falha após 3 tentativas: https://gitlab.com/josieljefferson12/playlists/-/raw/main/playlist.m3u
+2026-12-12 11:22:54,672 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/epg/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:54,688 [INFO] Tentativa 3/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/pornstars.m3u
+2026-12-12 11:22:54,696 [INFO] Tentativa 3/3 - URL: https://gitlab.com/josielluz/playlists/-/raw/main/playlists.m3u
+2026-12-12 11:22:54,712 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:54,712 [ERROR] Falha após 3 tentativas: https://gitlab.com/josielluz/playlists/-/raw/main/playlists.m3u
+2026-12-12 11:22:54,713 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/epg/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:54,797 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:54,798 [ERROR] Falha após 3 tentativas: https://gitlab.com/josieljefferson12/playlists/-/raw/main/pornstars.m3u
+2026-12-12 11:22:54,798 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/epg/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:54,808 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:54,808 [ERROR] Falha após 3 tentativas: https://gitlab.com/josielluz/playlists/-/raw/main/playlists.m3u
+2026-12-12 11:22:54,809 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:54,828 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:54,888 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:54,910 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:54,936 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:56,626 [INFO] Tentativa 2/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/pornstars.m3u
+2026-12-12 11:22:56,747 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:22:56,830 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/epg/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:56,890 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/epg/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:56,912 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/epg/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:56,938 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:56,955 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/782dyqdrqkh1xegen4zp
+2026-12-12 11:22:57,045 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/3wk1y24kx7uzdevxygz7
+2026-12-12 11:22:57,048 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:22:57,190 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:00,751 [INFO] Tentativa 3/3 - URL: https://gitlab.com/josieljefferson12/playlists/-/raw/main/pornstars.m3u
+2026-12-12 11:23:00,867 [ERROR] Erro HTTP: HTTPError - 403 Client Error: Forbidden for url: https://gitlab.com/users/sign_in
+2026-12-12 11:23:00,867 [ERROR] Falha após 3 tentativas: https://gitlab.com/josieljefferson12/playlists/-/raw/main/pornstars.m3u
+2026-12-12 11:23:00,868 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:00,957 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/epg/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:00,998 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:01,050 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/epg/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:01,051 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/epg/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:01,087 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:01,087 [ERROR] Falha após 3 tentativas: http://m3u4u.com/epg/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:01,087 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:01,169 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:01,169 [ERROR] Falha após 3 tentativas: http://m3u4u.com/epg/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:01,170 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/epg/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:01,195 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:01,265 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:01,265 [ERROR] Falha após 3 tentativas: http://m3u4u.com/epg/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:01,265 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/epg/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:01,296 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:01,320 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:01,320 [ERROR] Falha após 3 tentativas: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:01,320 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/epg/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:01,326 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:01,403 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:01,428 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:03,000 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:03,127 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:03,298 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/epg/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:03,329 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:03,406 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/epg/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:03,410 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:03,430 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/epg/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:03,450 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:03,538 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:03,540 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:07,131 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:07,258 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:07,258 [ERROR] Falha após 3 tentativas: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:07,258 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:07,400 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:07,414 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/epg/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:07,453 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:07,532 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:07,532 [ERROR] Falha após 3 tentativas: http://m3u4u.com/epg/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:07,532 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:07,543 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/epg/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:07,543 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/epg/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:07,675 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:07,676 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:07,676 [ERROR] Falha após 3 tentativas: http://m3u4u.com/epg/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:07,676 [INFO] Tentativa 1/3 - URL: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:07,679 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/epg/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:07,679 [ERROR] Falha após 3 tentativas: http://m3u4u.com/epg/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:07,679 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:07,679 [ERROR] Falha após 3 tentativas: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:07,795 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:09,402 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:09,538 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:09,677 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:09,798 [INFO] Tentativa 2/3 - URL: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:09,810 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:09,924 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:13,540 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:13,651 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:13,651 [ERROR] Falha após 3 tentativas: http://m3u4u.com/m3u/3wk1y24kx7uzdevxygz7
+2026-12-12 11:23:13,814 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:13,928 [INFO] Tentativa 3/3 - URL: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:13,944 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:13,944 [ERROR] Falha após 3 tentativas: http://m3u4u.com/m3u/782dyqdrqkh1xegen4zp
+2026-12-12 11:23:14,034 [ERROR] Erro HTTP: HTTPError - 500 Server Error: Internal Server Error for url: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:14,035 [ERROR] Falha após 3 tentativas: http://m3u4u.com/m3u/jq2zy9epr3bwxmgwyxr5
+2026-12-12 11:23:14,035 [INFO] Processo concluído em 38.72 segundos
+2026-12-12 11:23:14,035 [INFO] Resultado: 0 sucessos, 28 falhas
+2026-12-12 11:23:14,035 [WARNING] Alguns downloads falharam. Verifique os logs.
+2026-12-12 11:23:14,035 [INFO] Script finalizado
